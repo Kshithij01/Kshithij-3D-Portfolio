@@ -1,0 +1,37 @@
+.resume-card {
+  border-radius: var(--radius-lg);
+  padding: 46px 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  flex-wrap: wrap;
+  position: relative;
+  overflow: hidden;
+}
+
+.resume-card::before {
+  content: '';
+  position: absolute;
+  top: -30%;
+  left: -10%;
+  width: 40%;
+  aspect-ratio: 1;
+  background: radial-gradient(circle, var(--emerald-dim), transparent 70%);
+  pointer-events: none;
+}
+
+.resume-copy { max-width: 520px; position: relative; }
+
+.resume-actions {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  position: relative;
+}
+
+@media (max-width: 640px) {
+  .resume-card { padding: 32px 26px; }
+  .resume-actions .btn { width: 100%; }
+  .resume-actions { width: 100%; flex-direction: column; }
+}

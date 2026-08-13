@@ -1,0 +1,104 @@
+.contact {
+  position: relative;
+  overflow: hidden;
+}
+
+.contact-head { max-width: 700px; margin-bottom: 50px; }
+.contact-heading { text-transform: uppercase; font-size: clamp(1.7rem, 3.4vw, 2.5rem); }
+
+.contact-grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 30px;
+}
+
+.contact-links {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.contact-link {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 18px 20px;
+  border-radius: var(--radius-md);
+  font-size: 1.25rem;
+  color: var(--cyan);
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+.contact-link:hover { transform: translateX(4px); border-color: var(--border-strong); }
+
+.contact-link-label {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--text-faint);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.contact-link-value {
+  font-size: 0.98rem;
+  color: var(--text);
+  margin-top: 2px;
+}
+
+.contact-quick-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+  flex-wrap: wrap;
+}
+
+.contact-form {
+  padding: 28px;
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-self: start;
+}
+
+.contact-form-note {
+  font-size: 0.8rem;
+  color: var(--text-faint);
+  font-family: var(--font-mono);
+}
+
+.contact-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.contact-field input,
+.contact-field textarea {
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  color: var(--text);
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+  resize: vertical;
+  text-transform: none;
+  letter-spacing: normal;
+  transition: border-color 0.25s ease;
+}
+.contact-field input:focus,
+.contact-field textarea:focus {
+  outline: none;
+  border-color: var(--cyan);
+}
+
+.contact-submit { align-self: flex-start; margin-top: 6px; }
+
+@media (max-width: 860px) {
+  .contact-grid { grid-template-columns: 1fr; }
+}
